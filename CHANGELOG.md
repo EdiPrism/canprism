@@ -1,5 +1,16 @@
 # Changelog — CanPrism DBC ARXML Viewer
 
+## [1.0.3] - 2026-12-07
+
+### Fixed
+- **Semantic Diff `Disposer` Fix:** Registered `CanSemanticDiffTool.DelegatingViewer`'s child `SimpleDiffViewer` in IntelliJ's `Disposer` hierarchy to eliminate shutdown `ObjectTree` disposal warnings.
+- **Responsive Narrow ToolWindow Toolbars:** Replaced single-row `FlowLayout` toolbar strips with responsive multi-row `WrapPanel` layouts so action buttons never clip on compact sidebars.
+
+## [1.0.2] - 2026-11-28
+
+### Changed
+- **Direct Marketplace Links & Review Shortcut:** Updated fallback license links to `#36115`, added `Rate / Review on JetBrains Marketplace...` in the ToolWindow `?` menu, and migrated deprecated `FileEditorManager.openFile` calls to `OpenFileDescriptor`.
+
 ## [1.0.1] - 2026-11-13
 
 ### Added
